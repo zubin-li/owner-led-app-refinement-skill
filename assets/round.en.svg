@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',Helvetica,Arial,sans-serif" role="img" aria-label="Illustration with fictional data. The owner asks to see spending on Today without disturbing a carefully arranged page. The agent answers with one change, what stays, and how it will check.">
+<title>Illustration with fictional data. The owner asks to see spending on Today without disturbing a carefully arranged page. The agent answers with one change, what stays, and how it will check.</title>
+<rect width="960" height="540" rx="18" fill="#faf8f3"/>
+<text x="40" y="66" font-size="26" font-weight="650" fill="#1f2a27">One message in, one clear proposal out</text>
+<rect x="790" y="46" width="130" height="28" rx="14" fill="none" stroke="#e6e2d8"/>
+<text x="855" y="65" font-size="12.5" fill="#66736e" text-anchor="middle">Example reply</text>
+<text x="40" y="112" font-size="12.5" font-weight="650" fill="#66736e" letter-spacing=".6">YOU</text>
+<rect x="40" y="124" width="700" height="78" rx="16" fill="#e8f3ed"/>
+<text x="62" y="156" font-size="16" fill="#173d36">“I want to see spending on Today. I spent ages arranging this page.</text>
+<text x="62" y="182" font-size="16" fill="#173d36">Show me what you’d change first; don’t edit anything yet.”</text>
+<text x="140" y="246" font-size="12.5" font-weight="650" fill="#66736e" letter-spacing=".6">YOUR AGENT, WITH THE SKILL</text>
+<rect x="140" y="258" width="780" height="188" rx="16" fill="#ffffff" stroke="#e6e2d8"/>
+<circle cx="166" cy="295" r="5" fill="#b5452d"/><text x="184" y="300" font-size="15" font-weight="650" fill="#1f2a27">One change</text><text x="330" y="300" font-size="15" fill="#3d4a45">Add Spending to the widget library, not to everyone’s Today.</text>
+<line x1="160" y1="324" x2="880" y2="324" stroke="#eef0ea"/>
+<circle cx="166" cy="353" r="5" fill="#1f6b4f"/><text x="184" y="358" font-size="15" font-weight="650" fill="#1f2a27">What stays</text><text x="330" y="358" font-size="15" fill="#3d4a45">Your card order, sizes and hidden cards, after every upgrade.</text>
+<line x1="160" y1="382" x2="880" y2="382" stroke="#eef0ea"/>
+<circle cx="166" cy="411" r="5" fill="#1f6b4f"/><text x="184" y="416" font-size="15" font-weight="650" fill="#1f2a27">How I’ll check</text><text x="330" y="416" font-size="15" fill="#3d4a45">Reopen an old layout, add the card, remove it, compare.</text>
+<text x="40" y="494" font-size="14" fill="#66736e"><tspan fill="#1f6b4f" font-weight="700">✓</tspan><tspan dx="7">A proposed check, not a claim that the app passed. Nothing is edited until you agree.</tspan></text>
+</svg>

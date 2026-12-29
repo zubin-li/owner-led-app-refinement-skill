@@ -1,22 +1,40 @@
-# Owner-Led App Refinement
+<img src="assets/hero.en.svg" width="100%" alt="Owner-Led App Refinement — Keep what you love. Refine the rest.">
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [Download the skill](https://github.com/zubin-li/owner-led-app-refinement-skill/releases/download/v0.9.1/owner-led-app-refinement-0.9.1.zip) · [MIT](LICENSE)
+<div align="center">
+
+[English](README.md) · [简体中文](README.zh-CN.md)
 
 **“I asked for a spending card. Why did my whole dashboard move?”**
 
-An Agent Skill for people who already have a working app and want to keep improving it. Tell your AI what went wrong last time. It should recommend one change, protect the parts you like and show you how it checked both.
+An Agent Skill for people who already have a working app and keep improving it with AI. Tell your agent what went wrong last time. It recommends one change, protects the parts you like and shows you how it checked both.
 
-<img src="assets/cards.en.png" width="100%" alt="Life Ledger: the owner's Today dashboard on the left and the optional widget library on the right.">
+<p>
+<img alt="Release" src="https://img.shields.io/github/v/release/zubin-li/owner-led-app-refinement-skill?style=flat-square&color=173d36&label=release">
+<img alt="Agent Skill" src="https://img.shields.io/badge/Agent_Skill-5c8a70?style=flat-square">
+<img alt="English and Chinese" src="https://img.shields.io/badge/English_%C2%B7_%E4%B8%AD%E6%96%87-5c8a70?style=flat-square">
+<img alt="For app owners" src="https://img.shields.io/badge/for_app_owners-B5452D?style=flat-square">
+<img alt="License" src="https://img.shields.io/github/license/zubin-li/owner-led-app-refinement-skill?style=flat-square&color=173d36">
+</p>
 
-*Two views from the [Life Ledger public demo](https://github.com/zubin-li/life-ledger-deep-review/tree/d53ca439051303163bb8932c5a8e63f4f99ff337/docs/images/demo-preview/en-desktop), cropped and paired. Sample data. These are not before/after screenshots.*
+[**Download v0.9.1 ↗**](https://github.com/zubin-li/owner-led-app-refinement-skill/releases/download/v0.9.1/owner-led-app-refinement-0.9.1.zip)　·　[Install](https://github.com/zubin-li/owner-led-app-refinement-skill#install)　·　[Ten real cases](references/cases.md)　·　[Built from Life Ledger](https://github.com/zubin-li/life-ledger-deep-review)
 
-**Try this after installation:**
+</div>
+
+<img src="assets/round.en.svg" width="100%" alt="Fictional example: the owner asks to see spending on Today without disturbing the page; the agent replies with one change, what stays and how it will check.">
+
+No code needed on your side. Replies follow your language. [MIT](LICENSE)
+
+## Try it in one message
+
+After installation, say:
 
 > Use `owner-led-app-refinement`. I want to see spending on Today. I spent ages arranging this page. Show me what you'd change first; don't edit anything yet.
 
-A useful first answer: “I'd put Spending in the widget library. It costs one extra step to add, but no one's dashboard moves on upgrade. I'd reopen an old layout, add the card, then remove it and check the original order, sizes and hidden cards each time.”
+The reply above is the kind of answer to expect: a proposed check, not a claim that the app passed. Here is the real app the example comes from:
 
-That's a proposed check, not a claim that the app passed. [Case 5 and nine other decisions](references/cases.md) explain the reasoning.
+<img src="assets/cards.en.png" width="100%" alt="Life Ledger: the owner's Today dashboard on the left and the optional widget library on the right.">
+
+*Two views from the [Life Ledger public demo](https://github.com/zubin-li/life-ledger-deep-review/tree/d53ca439051303163bb8932c5a8e63f4f99ff337/docs/images/demo-preview/en-desktop), cropped and paired. Sample data. Left: the arranged Today page. Right: the widget library where Spending would go. Not before/after screenshots.* [Case 5 and nine other decisions](references/cases.md) explain the reasoning.
 
 ## Install
 

@@ -1,22 +1,40 @@
-# 陪你把已经做好的 App 调顺手
+<img src="assets/hero.zh.svg" width="100%" alt="Owner-Led App Refinement：留住你喜欢的，把其余调顺手。">
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [下载技能](https://github.com/zubin-li/owner-led-app-refinement-skill/releases/download/v0.9.1/owner-led-app-refinement-0.9.1.zip) · [MIT 许可](LICENSE)
+<div align="center">
+
+[English](README.md) · [简体中文](README.zh-CN.md)
 
 **“我只想加张消费卡片，怎么整个首页都变了？”**
 
-这个技能适合已经做出第一版、开始天天用自己 App 的人。告诉 AI 上次哪里不顺手，它应该给出一个改法，保住你喜欢的部分，并说明这两件事分别怎么验。
+这个 Agent Skill 适合已经做出第一版、开始天天用自己 App 的人。告诉 AI 上次哪里不顺手，它给出一个改法，保住你喜欢的部分，并说明这两件事分别怎么验。
 
-<img src="assets/cards.zh.png" width="100%" alt="Life Ledger 左侧是排好的今日页，右侧是供用户按需选择的组件库。">
+<p>
+<img alt="Release" src="https://img.shields.io/github/v/release/zubin-li/owner-led-app-refinement-skill?style=flat-square&color=173d36&label=release">
+<img alt="Agent Skill" src="https://img.shields.io/badge/Agent_Skill-5c8a70?style=flat-square">
+<img alt="中英文" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87_%C2%B7_English-5c8a70?style=flat-square">
+<img alt="给 App 主人" src="https://img.shields.io/badge/%E7%BB%99_App_%E4%B8%BB%E4%BA%BA-B5452D?style=flat-square">
+<img alt="License" src="https://img.shields.io/github/license/zubin-li/owner-led-app-refinement-skill?style=flat-square&color=173d36">
+</p>
 
-*两张[公开演示截图](https://github.com/zubin-li/life-ledger-deep-review/tree/d53ca439051303163bb8932c5a8e63f4f99ff337/docs/images/demo-preview/zh-desktop)经裁切并排展示，使用示例数据。左边是今日页，右边是组件库，不是改前改后。*
+[**下载 v0.9.1 ↗**](https://github.com/zubin-li/owner-led-app-refinement-skill/releases/download/v0.9.1/owner-led-app-refinement-0.9.1.zip)　·　[安装方法](https://github.com/zubin-li/owner-led-app-refinement-skill/blob/stable/README.zh-CN.md#安装)　·　[十个真实案例](references/cases.md)　·　[来自 Life Ledger 的开发](https://github.com/zubin-li/life-ledger-deep-review)
 
-**装好后，试着这样说：**
+</div>
+
+<img src="assets/round.zh.svg" width="100%" alt="虚构示例：主人想在今日页看到消费又不想打乱页面；助手给出一个改法、保留什么和怎么验证。">
+
+你这边不用写代码。它会用你的语言回复。[MIT 许可](LICENSE)
+
+## 一句话试用
+
+装好后，试着这样说：
 
 > 用 `owner-led-app-refinement` 帮我看看。我想在今日页看到消费，但这个页面我排了很久。先说你会怎么改，别动手。
 
-一段合适的回答是：“我建议先把消费卡放进组件库。想看的人多点一次添加，老用户升级后首页不动。验收时，先打开旧布局，再添加、移除卡片，每一步都重新打开，核对原来的顺序、大小和隐藏状态。”
+上图就是该期待的回答：一份检查方法，不是已经测过的结论。这个例子来自真实的应用：
 
-这是一份检查方法，不是已经测过的结论。[案例 5 和另外九个产品决定](references/cases.md)讲了为什么要这么做。
+<img src="assets/cards.zh.png" width="100%" alt="Life Ledger 左侧是排好的今日页，右侧是供用户按需选择的组件库。">
+
+*两张[公开演示截图](https://github.com/zubin-li/life-ledger-deep-review/tree/d53ca439051303163bb8932c5a8e63f4f99ff337/docs/images/demo-preview/zh-desktop)经裁切并排展示，使用示例数据。左边是排好的今日页，右边是消费卡该去的组件库，不是改前改后。*[案例 5 和另外九个产品决定](references/cases.md)讲了为什么要这么做。
 
 ## 安装
 
