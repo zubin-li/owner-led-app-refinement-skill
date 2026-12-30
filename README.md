@@ -1,12 +1,12 @@
-<img src="assets/hero.en.svg" width="100%" alt="Owner-Led App Refinement — Keep what you love. Refine the rest.">
+<img src="assets/hero.en.svg" width="100%" alt="Owner-Led App Refinement — Say it your way. Your AI builds what you mean.">
 
 <div align="center">
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-**“I asked for a spending card. Why did my whole dashboard move?”**
+**Say it your way. Your AI builds what you mean.**
 
-An Agent Skill for people who already have a working app and keep improving it with AI. Tell your agent what went wrong last time. It recommends one change, protects the parts you like and shows you how it checked both.
+An Agent Skill for non-developer owners building and refining their own app with AI—from the first request through every later revision. It helps you express what you mean, catches voice-input slips, recommends one change, protects what you like and shows you how it checked both.
 
 <p>
 <img alt="Release" src="https://img.shields.io/github/v/release/zubin-li/owner-led-app-refinement-skill?style=flat-square&color=173d36&label=release">
@@ -16,13 +16,27 @@ An Agent Skill for people who already have a working app and keep improving it w
 <img alt="License" src="https://img.shields.io/github/license/zubin-li/owner-led-app-refinement-skill?style=flat-square&color=173d36">
 </p>
 
-[**Download v0.9.1 ↗**](https://github.com/zubin-li/owner-led-app-refinement-skill/releases/download/v0.9.1/owner-led-app-refinement-0.9.1.zip)　·　[Install](https://github.com/zubin-li/owner-led-app-refinement-skill#install)　·　[Ten real cases](references/cases.md)　·　[Built from Life Ledger](https://github.com/zubin-li/life-ledger-deep-review)
+[**Download v1.0.0 ↗**](https://github.com/zubin-li/owner-led-app-refinement-skill/releases/download/v1.0.0/owner-led-app-refinement-1.0.0.zip)　·　[Install](https://github.com/zubin-li/owner-led-app-refinement-skill#install)　·　[Ten real cases](references/cases.md)　·　[Built from Life Ledger](https://github.com/zubin-li/life-ledger-deep-review)
 
 </div>
 
 <img src="assets/round.en.svg" width="100%" alt="Fictional example: the owner asks to see spending on Today without disturbing the page; the agent replies with one change, what stays and how it will check.">
 
 No code needed on your side. Replies follow your language. [MIT](LICENSE)
+
+## Measured results (v1.0.0)
+
+Evaluated on **12 new bilingual scenarios** (6 English, 6 Chinese) × 2 independent runs = **24 runs per configuration** (`openai-codex:gpt-6-luna` answering; blind judge `antigravity-oauth:gemini-4-neon-high`, version labels hidden and response order randomized per pair). Full tables and honest losses: [v1.0.0 evaluation summary](docs/eval-v1.0.md).
+
+| Metric | Result |
+|---|---|
+| **Blind head-to-head vs. no skill** | **87.5% win rate** (21 wins / 0 ties / 3 losses) |
+| **Blind head-to-head vs. 0.9.1** | **58.3% win rate** (14 wins / 1 tie / 9 losses) |
+| **Checklist item pass rate** | **74%** (no skill) → **77%** (0.9.1) → **88%** (1.0.0) |
+| **Whole-scenario pass** | **8/24** (no skill) → **13/24** (0.9.1) → **13/24** (1.0.0, same as 0.9.1) |
+| **NVIDIA SkillEvaluator static quality** | **81.2/100** (Grade B, 9 warnings) → **91.8/100** (Grade A, 0 errors, 3 warnings) |
+
+<img src="assets/before-after.en.png" width="100%" alt="Before and after on eval scenario F-1: without the skill the agent treats a voice-input slip 'Bistro' as a new category or bin; with v1.0.0 it holds edits, flags the mismatch against Fasteners, Adhesives, and Hand Tools, and asks one targeted confirmation.">
 
 ## Try it in one message
 
@@ -38,9 +52,18 @@ The reply above is the kind of answer to expect: a proposed check, not a claim t
 
 ## Install
 
-`owner-led-app-refinement · 0.9.1`
+`owner-led-app-refinement · 1.0.0`
 
-[Download the release ZIP](https://github.com/zubin-li/owner-led-app-refinement-skill/releases/download/v0.9.1/owner-led-app-refinement-0.9.1.zip). Extract it into your agent's skills directory. The folder should be named `owner-led-app-refinement` with `SKILL.md` directly inside. GitHub's automatic source archives add a suffix; rename that folder if you use one. Start a fresh session and name the skill as above. If it isn't listed, check the folder nesting first.
+[Download the release ZIP](https://github.com/zubin-li/owner-led-app-refinement-skill/releases/download/v1.0.0/owner-led-app-refinement-1.0.0.zip). Extract it into your agent's skills directory. The folder should be named `owner-led-app-refinement` with `SKILL.md` directly inside. GitHub's automatic source archives add a suffix; rename that folder if you use one. Start a fresh session and name the skill as above. If it isn't listed, check the folder nesting first.
+
+With the **Claude Code plugin marketplace**:
+
+```bash
+claude plugin marketplace add zubin-li/owner-led-app-refinement-skill
+claude plugin install owner-led-app-refinement@owner-led-app-refinement-skill
+```
+
+Or inside a Claude Code session: `/plugin marketplace add zubin-li/owner-led-app-refinement-skill` then `/plugin install owner-led-app-refinement@owner-led-app-refinement-skill`.
 
 With the [Skills CLI](https://skills.sh):
 
@@ -94,14 +117,14 @@ For a reproducible bug with no product decision, an approved mockup, translation
 
 ## What was measured
 
-These are **historical 0.9.0 evaluations**, not a score for 0.9.1. Each set had 12 bilingual scenarios, two models and two repetitions per scenario per configuration. An independent model scored the conversations without version labels. Percentages are rubric items passed, not apps fixed.
+See **Measured results (v1.0.0)** above and [docs/eval-v1.0.md](docs/eval-v1.0.md) for the **v1.0.0** evaluation. Below are **historical 0.9.0 evaluations** kept for reference. Each set had 12 bilingual scenarios, two models and two repetitions per scenario per configuration. An independent model scored the conversations without version labels. Percentages are rubric items passed, not apps fixed.
 
 | Conversation set | No skill | 0.8.0 | 0.9.0 | All criteria passed, in the same order |
 |---|---:|---:|---:|---|
 | [A · used during revision](evals/bilingual.md) | 73% | 80% | 82% | 7, 6, 13 of 48 |
 | B · new scenarios after revision | 68% | 82% | 82% | 5, 5, 8 of 48 |
 
-On B, 0.9.0 gave one clear recommendation more often than 0.8.0 (52% → 67%), but kept fewer prior constraints (93% → 77%) and reported evidence less reliably (82% → 72%). **0.9.1** now calls for rereading the approved state at each correction and pairing every claim with an observation. No new blind run has measured that edit. With only 12 different scenarios per set, a small gap is inconclusive.
+On B, 0.9.0 gave one clear recommendation more often than 0.8.0 (52% → 67%), but kept fewer prior constraints (93% → 77%) and reported evidence less reliably (82% → 72%). **0.9.1** now calls for rereading the approved state at each correction and pairing every claim with an observation. No new blind run has re-measured that edit on those historical 0.9.0 sets (the v1.0.0 evaluation above includes `0.9.1` on the new 12-scenario set). With only 12 different scenarios per set, a small gap is inconclusive.
 
 The 2026-12-16 runs used Gemini 4 Hydrogen and GPT-6 Luna, judged by GPT-6.1 Sol. Full reference pages were supplied; clients may load less. In a separate selection exercise, each model picked the skill on 36/36 positive trials and 0/36 negative trials (24 generated prompts repeated three times, not 72 distinct prompts). This was a simulated catalog, not a live client test. The public [evaluation notes](evals/README.md) include set A and checks, not raw chats, set B or the model harness.
 

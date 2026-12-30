@@ -72,6 +72,13 @@ These come from one owner building a personal life-and-money tracking app with A
 **Check first |** New screen with old data, upgrade from an old install, reopening. Reconcile against the full request, not only the last issue.
 **Elsewhere |** A new email template in the preview doesn't mean existing drafts use it.
 
+## 11. Voice input and slips of the tongue
+
+**Clue |** Dictation turned an existing screen or item name into a sound-alike word; guessing created a duplicate.
+**Trade-off |** Check source files, screens, and records first. Confirm one clear match in context; if it can't be resolved to one (none or multiple matches), ask once (overriding Builder mode's no-confirmation default) and pause the related change until answered. Never create a record from an unmatched name.
+**Check first |** One exact match, one homophone, one genuinely new name.
+**Elsewhere |** Voice-adding a task under a mangled project name must not create a new project.
+
 ## The owner's words behind the most common rework
 
 Verified fragments of the source owner's words, in the original Chinese with a translation. They belong to their context; they are not instructions for the current owner.
@@ -82,7 +89,7 @@ Verified fragments of the source owner's words, in the original Chinese with a t
 | Change one thing, break another | “你不只是删除了下面那排，你还把文字等位置改了！” — *"You didn't just delete that row, you moved the text too!"* | Side-by-side with the approved screenshot |
 | Forgetting earlier requests | “我跟你说一点，你就机械地改一点，然后就把之前的也全部忘掉。” — *"I tell you one thing, you change that one thing, and forget everything before."* | Reread the owner's words before planning |
 | Asking instead of deciding | “以后不要让我 A/B 选 A 或 B” — *"Don't make me choose between A and B."* | One recommendation with its cost |
-| Building without judging | “以后先判断每一步需不需要，不需要的直接不做。” — *"First judge whether each step is needed; if not, don't do it."* | Effort against value; mature solution first |
+| Building without evaluating | “以后先判断每一步需不需要，不需要的直接不做。” — *"First judge whether each step is needed; if not, don't do it."* | Effort against value; mature solution first |
 | Executing without questioning | “你必须分析一下这个做是否合理。如果不合理，你要给我建议” — *"You must analyse whether it makes sense. If it doesn't, advise me."* | Does the request serve the need? |
 | Half-switched languages | “模板是中文,里面内容也要是中文啊” — *"The template is Chinese, so the content must be Chinese too."* | Every string, sample and screenshot |
 | Partial sync | “结构同步了，但是照片墙里的照片没有同步。” — *"The structure synced, but the photos didn't."* | The full sync list on two devices |

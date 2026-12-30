@@ -90,10 +90,10 @@ Most owners need only some of these. Each step is a separate decision and never 
 
 | The problem now | What to add | Evidence before moving on |
 |---|---|---|
-| Only an idea | Clarify with a requirements skill or the guiding page; one local page that saves one record and keeps it after reopening | Every real click gives feedback; the owner tried it locally |
-| Clearing the browser or switching device loses records | Versioned export and restore | Restore into a clean profile; records and hand edits match. Browser storage is never the only backup |
-| Wants it on the home screen and offline | Installable web app (PWA) | Install the old version, keep one record, upgrade, go offline, reopen, with no cache clearing |
-| Two devices must share records | A cloud backend on the owner's own account, after a plain cost table | Device A writes, device B reads; another identity can't see it; a stale offline edit can't silently overwrite a newer one; photos and preferences on the sync list checked too |
-| The browser lacks a system capability they really need | A desktop or phone shell for that difference only | Same data, native feel; build, simulator and real device reported separately; upgrade from the old version works |
+| Only an idea | Clarify with a requirements skill or guiding page; one local page that saves and reloads a record | Real clicks give feedback; owner tried it locally |
+| Clearing browser or switching device loses data | Versioned export and restore | Restore into a clean profile; records and edits match. Browser storage is never the only backup |
+| Wants home screen and offline | Installable web app (PWA) | Install old version, keep a record, upgrade, go offline, reopen without clearing cache |
+| Two devices must share records | Cloud backend on owner's account, after a plain cost table | Device A writes, B reads; others can't see it; stale offline edit can't overwrite newer; photos/prefs checked |
+| Browser lacks a needed system feature | Desktop or phone shell for that difference only | Same data, native feel; build/simulator/device reported separately; upgrade works |
 
-Before deploying anything paid, list per service the need, the free allowance, whether going over is refused or charged, and the fallback. In-app quotas and billing alerts aren't spending caps. Staying local with backups is a fine answer.
+Before deploying anything paid, list per service the need, free tier, whether overage blocks or charges, and fallback. Quotas and alerts aren't spending caps. Staying local with backups is fine.

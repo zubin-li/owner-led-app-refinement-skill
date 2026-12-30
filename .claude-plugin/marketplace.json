@@ -1,0 +1,28 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "owner-led-app-refinement-skill",
+  "description": "Say it your way. Your AI builds what you mean. For non-developer owners building and refining their own apps.",
+  "owner": {
+    "name": "zubin-li"
+  },
+  "plugins": [
+    {
+      "name": "owner-led-app-refinement",
+      "description": "Help non-developer owners express what they mean, catch voice-input slips, protect approved work, and verify results—from the first request through every revision.",
+      "version": "1.0.0",
+      "source": "./",
+      "license": "MIT",
+      "category": "productivity",
+      "tags": [
+        "product-design",
+        "requirements",
+        "iterative-refinement",
+        "voice-input",
+        "non-technical-owners"
+      ],
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}
